@@ -1,0 +1,35 @@
+:root {
+  --bg: #020617;
+  --card: #0f172a;
+  --text: #ffffff;
+}
+
+[data-theme="dark"] {
+  --bg: #020617;
+  --card: #0f172a;
+  --text: #ffffff;
+}
+
+[data-theme="purple"] {
+  --bg: #2e1065;
+  --card: #581c87;
+  --text: #ffffff;
+}
+
+[data-theme="blue"] {
+  --bg: #082f49;
+  --card: #0c4a6e;
+  --text: #ffffff;
+}
+
+[data-theme="green"] {
+  --bg: #052e16;
+  --card: #14532d;
+  --text: #ffffff;
+}
+
+[data-theme="light"] {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #111827;
+}

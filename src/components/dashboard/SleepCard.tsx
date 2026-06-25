@@ -1,0 +1,53 @@
+const SleepCard = () => {
+  return (
+    <div
+      className="
+        rounded-2xl
+        p-4
+      "
+      style={{
+        backgroundColor: "var(--card)",
+        color: "var(--text)",
+      }}
+    >
+      <div className="flex items-center gap-2">
+
+        <span className="text-lg">
+          😴
+        </span>
+
+        <p
+          className="
+            text-xs
+            text-slate-400
+          "
+        >
+          Sleep
+        </p>
+
+      </div>
+
+      <h2
+        className="
+          text-2xl
+          font-bold
+          mt-3
+        "
+      >
+        7h 45m
+      </h2>
+
+      <p
+        className="
+          text-xs
+          text-purple-400
+          mt-2
+        "
+      >
+        Good Recovery
+      </p>
+    </div>
+  );
+};
+
+export default SleepCard;
